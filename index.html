@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="#090d11" name="theme-color"/><title>LitterBase — Swiss field robotics for cleaner trails</title><meta content="Swiss robotics for collecting litter in difficult natural environments." name="description"/><link rel="stylesheet" href="base.css"/><meta content="Swiss-engineered robotic litter collection for difficult-to-access natural environments. See the real prototype and explore a LitterBase alpine pilot." name="description"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&amp;display=swap"/><link href="cinematic.css" rel="stylesheet"/><meta property="og:site_name" content="LitterBase"/><meta property="og:type" content="website"/><meta property="og:title" content="LitterBase — Swiss field robotics"/><meta property="og:description" content="See the prototype for selective litter collection on difficult terrain."/><meta property="og:image" content="assets/23f1f6aac359e.webp"/><meta property="og:image:alt" content="LitterBase prototype with a robotic arm and onboard collection bin"/><link rel="icon" href="assets/litterbase-icon.svg" type="image/svg+xml"/></head><body><a class="skip" href="#content">Skip to content</a><header class="header"><div class="container nav-wrap"><a aria-label="LitterBase home" class="brand" href="#/home">LitterBase</a><nav aria-label="Main navigation" class="navigation" id="navigation"><a class="" href="#/solution">Robot</a><a class="" href="#/technology">Technology</a><a class="" href="#/impact">Applications</a><a class="" href="#/about">Company</a><a class="" href="#/team">Team</a><a class="" href="#/demo">Demo</a></nav><a class="nav-cta" href="#/pilot">Explore a pilot <span aria-hidden="true">↗</span></a><button aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation" class="nav-toggle"><span></span><span></span><span></span></button></div></header><main class="site-page" data-site-page="index" id="content" tabindex="-1"><section class="machine-hero" aria-labelledby="machine-title">
+  <div class="machine-stage">
+    <img data-src="assets/prototype-cutout.png" data-srcset="assets/prototype-cutout-720.png 720w, assets/prototype-cutout.png 1438w" sizes="(max-width: 720px) 94vw, 64vw" width="1438" height="1093" alt="Actual LitterBase prototype with four wheels, an articulated arm and its onboard collection bin" fetchpriority="high"/>
+    <noscript><img src="assets/prototype-cutout-720.png" width="720" height="547" alt="Actual LitterBase prototype"/></noscript>
+  </div>
+  <div class="container machine-hero-inner">
+    <div class="machine-hero-copy">
+      <p class="section-label">Physical AI for the outdoors</p>
+      <h1 id="machine-title"><span>Intelligence meets</span> <span>terrain.</span></h1>
+      <p>Robotic litter collection for complex outdoor environments.</p>
+      <div class="hero-actions"><a class="button solid" href="#/home/watch">Watch the prototype <span aria-hidden="true">▶</span></a><a class="button outline" href="#/solution">Explore the robot <span aria-hidden="true">↗</span></a></div>
+    </div>
+    <p class="machine-status"><span></span> Integrated prototype <b>Controlled-condition pickup demonstrated</b></p>
+  </div>
+</section>
+
+<section class="section studio-reveal"><div class="container">
+ <div class="studio-heading"><p class="section-label">The integrated machine</p><h2>Meet the LitterBase prototype.</h2></div>
+ <figure class="studio-figure" data-image-reveal>
+ <img src="assets/prototype-cutout.png" width="1438" height="1093" loading="lazy" alt="Actual LitterBase prototype, showing the wheeled chassis, arm and onboard cardboard collection bin"/>
+ <figcaption><span>Front RGB camera</span><span>SO-101 arm</span><span>AgiBot D1 Ultra platform</span><span>Onboard collection bin</span></figcaption>
+ </figure>
+</div></section><section class="section vision-band"><div class="container">
+  <div class="vision-copy"><p class="section-label">Front RGB camera</p><h2>From perception<br/>to action.</h2><p>The front camera locates likely litter. That information guides the wheeled base into reach before the arm grasps the target.</p><a class="link-arrow" href="#/technology">Explore the perception system <span aria-hidden="true">↗</span></a></div>
+  <figure><img src="assets/0b1812ae7517b.webp" width="1280" height="720" loading="lazy" alt="Annotated front camera feed from the demonstration with object detections and a driving status readout"/><figcaption>Recorded perception output · Leukerbad demonstration</figcaption></figure>
+</div></section><section class="section product-story" aria-label="Pickup sequence"><div class="container">
+  <div class="story-heading"><p class="section-label">Pickup sequence</p><h2>Three systems. One mission.</h2><p>Follow the demonstrated sequence in a 3D reconstruction based on footage.</p></div>
+  <div class="story-layout">
+    <div class="story-display"><div class="story-mobile-controls media-tabs" role="group" aria-label="Pickup stage"><button type="button" data-story-select="perception" aria-pressed="true">Detect</button><button type="button" data-story-select="mobility" aria-pressed="false">Position</button><button type="button" data-story-select="manipulation" aria-pressed="false">Collect</button></div><div class="robot-player story-player" data-story-view>
+      <div class="robot-viewport">
+        <span class="robot-loading" role="status" hidden>Loading the 3D model…</span>
+        <canvas hidden role="img" aria-label="3D reconstruction of the four-wheeled LitterBase robot picking up a plastic bottle with its articulated arm"></canvas>
+        <div class="robot-fallback">
+          <img src="assets/prototype-cutout-720.png" width="720" height="547" alt="Actual LitterBase prototype with its four wheeled legs, articulated arm and collection box" loading="lazy"/>
+          <a class="button solid" href="#/demo">Watch the original demonstration <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="robot-controls" hidden aria-label="Animation playback">
+
+        <div class="robot-transport">
+          <button type="button" class="robot-play">Play</button>
+          <input type="range" min="0" max="1000" value="0" aria-label="Animation progress" aria-valuetext="0%"/>
+        </div>
+        <p class="robot-description" aria-live="polite">The wheeled platform’s front camera detects the bottle. The base moves into reach, then the SO-101 arm lifts the bottle and folds back over the collection bin.</p>
+      </div>
+    </div>
+    </div>
+    <div class="story-chapters">
+      <article data-story-step="perception"><button type="button" aria-pressed="false"><small>01</small> Detect</button><p>The front RGB camera supplies an annotated view of candidate litter.</p></article>
+      <article data-story-step="mobility"><button type="button" aria-pressed="false"><small>02</small> Position</button><p>The wheeled platform brings the pickup target within reach of the arm.</p></article>
+      <article data-story-step="manipulation"><button type="button" aria-pressed="false"><small>03</small> Collect</button><p>The SO-101 gripper closes on the bottle; the arm lifts it and folds back over the onboard bin.</p></article>
+    </div>
+  </div>
+</div></section><section class="section film-section" id="watch"><div class="container"><div class="film-heading"><p class="section-label">Prototype film · 46 seconds</p><h2>Built. Integrated. Demonstrated.</h2><p>Original footage of a controlled pickup in Leukerbad.</p></div><div class="video-frame big-video film-screen" data-film-screen>
+ <img src="assets/film/prototype-poster.jpg" width="960" height="540" alt="The prototype’s gripper lifting a plastic bottle during the indoor demonstration" loading="lazy"/>
+ <button class="film-play" type="button" data-film-play><span aria-hidden="true">▶</span> Play the original film</button>
+
+ <noscript><a href="#/demo/footage">See the original film</a></noscript>
+</div><a class="link-arrow" href="#/demo/footage">Open the film page and transcript <span aria-hidden="true">↗</span></a></div></section><section class="environment-band">
+  <img src="assets/mountain-bank/matterhorn-zermatt-01.jpg" width="1920" height="1280" alt="A mountain path above Zermatt" loading="lazy"/>
+  <div class="container"><p class="section-label">Intended operating environments</p><h2>Beyond pavement.</h2><p>Mountain trails, resort land and managed forests are candidates for future supervised testing.</p><a class="button outline" href="#/impact">Explore applications <span aria-hidden="true">↗</span></a></div>
+</section><section class="section roadmap-band"><div class="container"><h2>Development roadmap</h2><ol><li><span>01</span><strong>Integrated prototype</strong><small>Controlled pickup demonstrated</small></li><li><span>02</span><strong>Field validation</strong><small>Supervised outdoor testing planned</small></li><li><span>03</span><strong>Proposed pilot</strong><small>Partner and site selection</small></li></ol><a class="link-arrow" href="#/technology/validation">See the validation plan <span aria-hidden="true">↗</span></a></div></section><section class="cta-section industrial-cta"><div class="container"><h2>Let’s take robotics further.</h2><p>Help shape the first supervised trial on a real cleanup route.</p><a class="button solid" href="#/pilot">Explore a pilot <span aria-hidden="true">↗</span></a></div></section></main>
+<main class="site-page" data-site-page="solution" hidden="" tabindex="-1"><section class="section product-intro"><div class="container product-intro-layout"><div><p class="section-label">The integrated prototype</p><h1>The LitterBase robot</h1><p class="lead">A wheeled platform for selective litter pickup. The current prototype has demonstrated one pickup sequence in controlled conditions.</p><a class="button solid" href="#/solution/operation">Inspect the machine <span aria-hidden="true">↘</span></a></div><figure data-image-reveal><img src="assets/prototype-cutout.png" width="1438" height="1093" alt="The LitterBase prototype with its wheeled base, SO-101 arm and onboard bin"/><figcaption>Actual prototype · Leukerbad</figcaption></figure></div></section><section class="section robot-lab" id="operation">
+  <div class="container">
+    <div class="split-heading">
+      <div>
+        <p class="section-label">Interactive 3D</p>
+        <h2>One pickup, three systems</h2>
+      </div>
+      <p>Follow the Leukerbad prototype from approach to collection. This 3D reconstruction illustrates the hardware and sequence shown in the controlled demonstration. Geometry and motion are interpreted from footage.</p>
+    </div>
+    <div class="robot-player configurator" data-orbit data-components>
+      <div class="robot-viewport">
+        <span class="robot-loading" role="status" hidden>Loading the 3D model…</span>
+        <canvas hidden tabindex="0" role="img" aria-label="Interactive 3D model. Use arrows to orbit and plus or minus to zoom."></canvas>
+        <div class="robot-fallback">
+          <img src="assets/prototype-cutout-720.png" width="720" height="547" alt="Actual LitterBase prototype with its four wheeled legs, articulated arm and collection box" loading="lazy"/>
+          <a class="button solid" href="#/demo">Watch the original demonstration <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="robot-controls" hidden>
+<div class="component-toolbar" role="group" aria-label="Hardware components">
+<button type="button" data-component="overview" aria-pressed="true">Overview</button><button type="button" data-component="perception" aria-pressed="false">Perception</button><button type="button" data-component="mobility" aria-pressed="false">Mobility</button><button type="button" data-component="manipulation" aria-pressed="false">Manipulation</button><button type="button" data-component="collection" aria-pressed="false">Collection</button>
+</div><p class="component-note" data-component-note aria-live="polite">Integrated LitterBase prototype</p>
+<div class="tech-view-tools"><p>Drag to orbit. Use arrow keys and +/− to adjust the view.</p><button type="button" class="tech-wire" aria-pressed="false">Wireframe</button><button type="button" class="tech-reset">Reset view</button></div>
+        <div class="robot-modes" role="group" aria-label="Robot animation">
+          <button type="button" data-robot-mode="operation" aria-pressed="true">Full operation</button>
+          <button type="button" data-robot-mode="physical" aria-pressed="false">Physical system</button>
+          <button type="button" data-robot-mode="perception" aria-pressed="false">Perception</button>
+          <button type="button" data-robot-mode="action" aria-pressed="false">Action</button>
+        </div>
+        <div class="robot-transport">
+          <button type="button" class="robot-play">Play</button>
+          <input type="range" min="0" max="1000" value="0" aria-label="Animation progress" aria-valuetext="0%"/>
+        </div>
+        <p class="robot-description" aria-live="polite">The wheeled platform’s front camera detects the bottle. The base moves into reach, then the SO-101 arm lifts the bottle and folds back over the collection bin.</p>
+      </div>
+    </div>
+    <dl class="model-components" aria-label="Prototype components">
+<div><dt>Perception</dt><dd>Front RGB camera on the mobile base</dd></div>
+<div><dt>Mobility</dt><dd>AgiBot D1 Ultra wheeled platform</dd></div>
+<div><dt>Manipulation</dt><dd>SO-101 arm and onboard collection bin</dd></div>
+</dl><a class="link-arrow robot-demo-link" href="#/demo">Compare with the real demo <span aria-hidden="true">↗</span></a>
+  </div>
+</section>
+<section class="section robot-editorial robot-editorial-hardware" aria-labelledby="robot-hardware-title">
+  <div class="robot-editorial-media">
+    <img src="assets/17770a0c5921e.webp" alt="The LitterBase prototype holding a bottle above its onboard collection tray" width="1280" height="720" loading="lazy" decoding="async"/>
+  </div>
+  <div class="robot-editorial-copy">
+    <p class="section-label">Leukerbad prototype</p>
+    <h2 id="robot-hardware-title">A pickup, from camera to bin.</h2>
+    <p>The wheeled platform’s front camera detects the litter and the wheeled base brings it within reach. The SO-101 arm grasps it, lifts it, and folds straight back over the onboard bin.</p>
+    <a class="link-arrow" href="#/technology">Explore the engineering <span aria-hidden="true">↗</span></a>
+  </div>
+</section>
+<section class="section section-dark robot-method" aria-label="Pickup and recovery stages">
+  <div class="container"><div class="process"><article><b>01</b><h3>Recognize</h3><p>The wheeled platform’s front camera identifies likely litter and guides target selection.</p></article><article><b>02</b><h3>Navigate &amp; position</h3><p>The mobile base moves the arm toward the object; outdoor navigation remains under development.</p></article><article><b>03</b><h3>Grasp &amp; collect</h3><p>The SO-101 arm picks up the target and deposits it in a bin during controlled tests.</p></article><article><b>04</b><h3>Return &amp; recover</h3><p>Future station-based robots would recharge, empty collected waste, and resume a defined route.</p></article></div></div></section><section class="section robot-editorial robot-editorial-trails" aria-labelledby="robot-trails-title">
+  <div class="robot-editorial-media">
+    <img width="1920" height="1281" src="assets/mountain-bank/grand-teton-mountains-04.jpg" alt="Hikers crossing a rocky mountain trail in the Teton Range" loading="lazy" decoding="async"/>
+  </div>
+  <div class="robot-editorial-copy">
+    <p class="section-label">Alpine terrain</p>
+    <h2 id="robot-trails-title">Where cleanup gets harder.</h2>
+    <p>On narrow mountain trails, crews may have to reach and carry out litter on foot. That access problem shapes the next phase of LitterBase’s outdoor testing.</p>
+    <a class="link-arrow" href="#/impact">Explore alpine cleanup <span aria-hidden="true">↗</span></a>
+  </div>
+</section>
+<section class="section section-cream"><div class="container"><div class="eyebrow"><i></i>TARGET APPLICATIONS</div><h2 class="section-title">One mission. Many environments.</h2><p class="section-lead">Our long-term product aims to adapt to different natural surfaces. Not all the environments below have been tested.</p><div class="application-grid"><article><div class="app-img" style="background-image:url('assets/alpine-grindelwald.webp')"></div><span>01 / FIRST PILOT TARGET</span><h3>Alpine trails</h3><p>Hiking routes and mountain paths following snowmelt.</p></article><article><div class="app-img forest" style="background-image:url(assets/forest-waldkirch.webp)"></div><span>02 / FUTURE APPLICATION</span><h3>Forest paths</h3><p>Woodland routes and managed natural areas.</p></article><article><div class="app-img terrain" style="background-image:url(assets/steep-augstmatthorn.webp)"></div><span>03 / LONG-TERM AMBITION</span><h3>Steep terrain</h3><p>Sloped and difficult-to-access areas after safety validation.</p></article></div></div></section><section class="section section-dark future-vision" id="future-vision"><div class="container"><div class="split-heading"><div><div class="eyebrow"><i></i>FUTURE VISION</div><h2>A station at the edge.<br/><span class="accent">Robots beyond it.</span></h2></div><p>An illustrative fleet would patrol assigned routes, send pickup records to a base station and return after a mission. The simulation explores a future operating concept.</p></div><div class="station-map">
+  <div class="station-map-view">
+    <img src="assets/station-aerial.jpg" width="1536" height="1024" loading="lazy" alt="Overhead view of a fictional alpine forest with three paths meeting beside a small station"/>
+    <canvas aria-hidden="true"></canvas>
+    <span class="station-pin">Base station</span>
+  </div>
+  <div class="station-console">
+    <div class="station-console-head">
+      <h3>Forest cleanup mission</h3>
+      <span class="station-tag">Future concept</span>
+    </div>
+    <div class="station-controls">
+      <button type="button" class="station-play">Play mission</button>
+      <label><span class="station-sr">Mission progress</span><input class="station-slider" type="range" min="0" max="32000" value="0" aria-valuetext="Mission start"/></label>
+      <label class="station-toggle"><input class="station-links" type="checkbox" checked/> Wireless links</label>
+    </div>
+    <div class="station-units" role="group" aria-label="Inspect robots">
+      <button type="button" data-unit="0" aria-pressed="true"><span class="station-dot" aria-hidden="true"></span><span>Robot 01</span><small>West trail</small></button>
+      <button type="button" data-unit="1" aria-pressed="false"><span class="station-dot" aria-hidden="true"></span><span>Robot 02</span><small>North trail</small></button>
+      <button type="button" data-unit="2" aria-pressed="false"><span class="station-dot" aria-hidden="true"></span><span>Robot 03</span><small>East trail</small></button>
+    </div>
+    <dl class="station-telemetry">
+      <div><dt>Selected robot</dt><dd data-station-status>Docked</dd></div>
+      <div><dt>Fleet collected</dt><dd data-station-pickups>0 items</dd></div>
+      <div><dt>Pickup records at base</dt><dd data-station-reports>0 received</dd></div>
+    </dl>
+  </div>
+</div><p class="subtle-note">Concept only: automatic charging, return-to-base and independently navigated patrol routes have not been validated in the prototype.</p></div></section><section class="section section-sage"><div class="container"><div class="eyebrow"><i></i>WHAT WE AIM TO COLLECT</div><h2 class="section-title">Four priority waste categories.</h2><p class="section-lead">The initial product priorities include both larger objects and smaller, more challenging litter. Success across all categories is not yet established.</p><div class="waste-grid"><span>Plastic bottles</span><span>Aluminium cans</span><span>Food packaging &amp; wrappers</span><span>Cigarette butts</span></div></div></section></main>
+<main class="site-page" data-site-page="technology" hidden tabindex="-1">
+<section class="section engineering-intro"><div class="container"><div><p class="section-label">Engineering</p><h1>From pixels to pickup</h1><p class="lead">A front RGB camera, onboard compute, a wheeled base and an articulated arm work together on a single target.</p><a class="button outline" href="#/technology/model">Inspect the mechanism <span aria-hidden="true">↘</span></a> <a class="button outline" href="#/technology/code">Source code <span aria-hidden="true">↘</span></a></div><figure><img src="assets/17770a0c5921e.webp" width="1280" height="720" alt="The original prototype’s SO-101 arm raising a bottle beside the onboard electronics"/><figcaption>SO-101 arm and onboard electronics · Original demonstration</figcaption></figure></div></section>
+<section class="section robot-editorial technology-split vision-split" aria-labelledby="vision-title">
+  <div class="vision-switch" data-vision-switch>
+<div class="media-tabs" role="group" aria-label="Recorded views"><button type="button" data-vision="detection" aria-pressed="true">Annotated camera</button><button type="button" data-vision="external" aria-pressed="false">External view</button></div>
+<figure data-vision-panel="detection"><img src="assets/0b1812ae7517b.webp" width="1280" height="720" loading="lazy" alt="Annotated camera output showing detections and movement status"/><figcaption>Recorded front camera output. Play to view an excerpt from the original film.</figcaption><button class="button outline" type="button" data-clip="detect">Play detection excerpt</button></figure>
+<figure data-vision-panel="external" hidden><img src="assets/17770a0c5921e.webp" width="1280" height="720" loading="lazy" alt="External camera view of the prototype lifting the target bottle"/><figcaption>Separate external recording segment from the same demonstration.</figcaption><button class="button outline" type="button" data-clip="position">Play positioning excerpt</button></figure>
+</div>
+  <div class="robot-editorial-copy">
+    <p class="section-label">Perception</p>
+    <h2 id="vision-title">What does the robot see?</h2>
+    <p>The AgiBot’s front RGB camera supplies the view used to detect and track candidate litter. In the demo, bounding boxes show the detector’s output while the status readout shows whether the base is moving. The project repository includes experiments with YOLO-World and TACO-weighted detection. The exact model and configuration used in this recording have not been confirmed.</p>
+    <dl class="tech-specs"><div><dt>Input</dt><dd>Front RGB camera</dd></div><div><dt>Output</dt><dd>Object detections and target location</dd></div></dl>
+  </div>
+</section>
+<section class="section engineering-flow"><div class="container"><p class="section-label">System architecture</p><h2>The pickup chain</h2><div class="flow-nodes" role="group" aria-label="Inspect subsystem"><button type="button" data-node="camera" aria-pressed="true"><small>01</small>RGB camera</button><button type="button" data-node="detection" aria-pressed="false"><small>02</small>Object detection</button><button type="button" data-node="compute" aria-pressed="false"><small>03</small>Embedded compute</button><button type="button" data-node="mobility" aria-pressed="false"><small>04</small>Wheeled mobility</button><button type="button" data-node="arm" aria-pressed="false"><small>05</small>Arm and bin</button></div><div class="flow-description"><p data-node-info="camera"><strong>RGB camera</strong> The front RGB camera supplies the image used for target detection.</p><p data-node-info="detection" hidden><strong>Object detection</strong> The annotated input identifies candidate objects and supports target selection.</p><p data-node-info="compute" hidden><strong>Embedded compute</strong> A Raspberry Pi 5 coordinates sensing and commands to the platform.</p><p data-node-info="mobility" hidden><strong>Wheeled mobility</strong> The AgiBot D1 Ultra positions the arm within reach of the target.</p><p data-node-info="arm" hidden><strong>Arm and bin</strong> The SO-101 arm grasps the target and places it into the onboard collection bin.</p></div><p class="subtle-note">Simplified information and motion flow based on the integrated prototype.</p></div></section><section class="section robot-lab tech-model" id="model">
+  <div class="container">
+    <div class="split-heading">
+      <div><p class="section-label">3D engineering view</p><h2>Inspect the mechanism</h2></div>
+      <p>Orbit the model during a pickup, switch to wireframe to see the geometry, or scrub to compare the arm’s reach and its fold over the bin. The geometry is reconstructed from prototype footage.</p>
+    </div>
+    <div class="robot-player tech-player" data-orbit>
+      <div class="robot-viewport">
+        <span class="robot-loading" role="status" hidden>Loading the 3D model…</span>
+        <canvas hidden tabindex="0" role="img" aria-describedby="tech-orbit-help" aria-label="3D reconstruction of the four-wheeled LitterBase robot picking up a plastic bottle with its articulated arm"></canvas>
+        <div class="robot-fallback">
+          <img src="assets/prototype-cutout-720.png" width="720" height="547" alt="Actual LitterBase prototype with its four wheeled legs, articulated arm and collection box" loading="lazy"/>
+          <a class="button solid" href="#/demo">Watch the original demonstration <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="robot-controls" hidden>
+        <div class="robot-modes" role="group" aria-label="Robot animation">
+          <button type="button" data-robot-mode="operation" aria-pressed="true">Full operation</button>
+          <button type="button" data-robot-mode="physical" aria-pressed="false">Physical system</button>
+          <button type="button" data-robot-mode="perception" aria-pressed="false">Perception</button>
+          <button type="button" data-robot-mode="action" aria-pressed="false">Action</button>
+        </div>
+        <div class="tech-view-tools">
+          <p id="tech-orbit-help">Drag to orbit. Scroll to zoom while the view has focus, or use the arrow and +/− keys.</p>
+          <button type="button" class="tech-wire" aria-pressed="false">Wireframe</button>
+          <button type="button" class="tech-reset">Reset view</button>
+        </div>
+        <div class="robot-transport">
+          <button type="button" class="robot-play">Play</button>
+          <input type="range" min="0" max="1000" value="0" aria-label="Animation progress" aria-valuetext="0%"/>
+        </div>
+        <p class="robot-description" aria-live="polite">The wheeled platform’s front camera detects the bottle. The base moves into reach, then the SO-101 arm lifts the bottle and folds back over the collection bin.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+<section class="section robot-editorial robot-editorial-trails technology-split" aria-labelledby="control-title">
+  <div class="robot-editorial-media">
+    <img width="1280" height="720" src="assets/4820df0900589.webp" alt="The wheeled AgiBot platform used to position the arm" loading="lazy" decoding="async"/>
+  </div>
+  <div class="robot-editorial-copy">
+    <p class="section-label">Embedded coordination</p>
+    <h2 id="control-title">One pickup, four subsystems</h2>
+    <p>The Raspberry Pi 5 coordinates the front camera and target detection with commands to the mobile base and arm. In a supervised trial, an operator needs a way to stop the system and recover it safely. The base positions the gripper in reach of the target, then the arm takes over the pickup and deposit.</p>
+    <dl class="tech-specs"><div><dt>Compute</dt><dd>Raspberry Pi 5</dd></div><div><dt>Mobility</dt><dd>AgiBot D1 Ultra</dd></div><div><dt>Manipulation</dt><dd>SO-101 arm</dd></div></dl>
+  </div>
+</section>
+<section class="section robot-editorial technology-split" aria-labelledby="tech-field-title">
+  <div class="robot-editorial-media"><img width="1920" height="794" src="assets/mountain-bank/dolomites-seceda-05.jpg" alt="Open alpine ridges and trails in the Dolomites" loading="lazy" decoding="async"/></div>
+  <div class="robot-editorial-copy">
+    <p class="section-label">Field validation</p>
+    <h2 id="tech-field-title">Outside the controlled course</h2>
+    <p>Shifting light, uneven ground and narrow paths change what the camera can see and where the base can stop. Those conditions shape the next tests for approach, collection and safe recovery.</p>
+    <a class="link-arrow" href="#/impact">See the alpine cleanup challenge <span aria-hidden="true">↗</span></a>
+  </div>
+</section>
+<section class="section section-cream" id="code" aria-labelledby="code-title"><div class="container"><p class="section-label">Open source</p><h2 class="section-title" id="code-title">The code behind each subsystem</h2><p class="section-lead">Each subsystem lives in its own GitHub repository.</p><div class="tech-columns">
+<article><img src="assets/can.png" loading="lazy" alt="Computer vision view from the prototype"/><span>01 / PERCEPTION + ARM ALIGNMENT</span><h3>Computer vision</h3><p>Trash detection (YOLO, TACO dataset) on the wrist camera; the SO-101 lines up above the target.</p><a class="repo-link" href="https://github.com/AlessandroPorteri/Hackathon-Project" target="_blank" rel="noopener noreferrer">GitHub · Hackathon-Project <span aria-hidden="true">↗</span></a></article>
+<article><img src="assets/17770a0c5921e.webp" width="1280" height="720" loading="lazy" alt="SO-101 arm lifting a bottle"/><span>02 / MANIPULATION</span><h3>Trash pickup</h3><p>Fine-tuned YOLO11 trash model, scan-and-pick routine and arm hold controller.</p><a class="repo-link" href="https://github.com/PaulLefeuvre/Trash_pickup" target="_blank" rel="noopener noreferrer">GitHub · Trash_pickup <span aria-hidden="true">↗</span></a></article>
+<article><img src="assets/0b1812ae7517b.webp" width="1280" height="720" loading="lazy" alt="Annotated camera output used for navigation"/><span>03 / MOBILITY</span><h3>Autonomous navigation</h3><p>Object detection, visual-servoing approach and posture control for the AgiBot D1 wheeled robot.</p><a class="repo-link" href="https://github.com/JustinLungu/D1W-Robodog-Autonomous-Nav" target="_blank" rel="noopener noreferrer">GitHub · D1W-Robodog-Autonomous-Nav <span aria-hidden="true">↗</span></a></article>
+</div></div></section>
+<section class="section section-dark" id="validation"><div class="container">
+<p class="section-label">Capability and validation</p><h2 class="section-title">What the prototype has shown</h2>
+<div class="roadmap">
+ <div class="road"><span>Demonstrated in controlled conditions</span><h3>Vision-guided pickup</h3><p>Footage shows a target detected, approached, grasped and deposited. Full end-to-end autonomy was not established by the footage.</p></div>
+ <div class="road"><span>To be benchmarked</span><h3>Repeatability and intervention</h3><p>Measure successful deposits per attempt, time from detection to deposit, and operator interventions per mission. Results are not published.</p></div>
+ <div class="road"><span>Under development</span><h3>Terrain handling and recovery</h3><p>Test surface, incline and lighting limits, stop conditions, and recovery from blocked routes, missed grasps and lost targets. Outdoor performance is not validated.</p></div>
+ <div class="road"><span>Future concept</span><h3>Stations and fleet operations</h3><p>Evaluate return, docking, charging and operations under supervision. Compare labor, setup, travel, maintenance and recovery costs against a site’s manual baseline. Economics are not validated.</p></div>
+</div></div></section>
+</main>
+<main class="site-page" data-site-page="impact" hidden tabindex="-1">
+<section class="page-hero alpine-bg cleanup-hero"><div class="container"><div class="eyebrow"><i></i>03 / THE PROBLEM &amp; EVIDENCE</div><h1>Where we intend to operate</h1><p class="lead">Alpine trails and managed natural areas are candidate environments. Outdoor mobility and collection performance still require field validation.</p></div></section>
+<section class="application-band" aria-label="Candidate operating environments">
+  <figure><img src="assets/alpine-grindelwald.webp" width="1440" height="960" loading="lazy" alt="Trail crossing a steep alpine slope above Grindelwald"/><figcaption>Mountain trails <span>Uneven surfaces and dispersed litter</span></figcaption></figure>
+  <figure><img src="assets/forest-waldkirch.webp" width="1440" height="960" loading="lazy" alt="A narrow managed forest path among tall trees"/><figcaption>Managed natural areas <span>Long routes with limited vehicle access</span></figcaption></figure>
+</section>
+<section class="section section-cream"><div class="container"><h2 class="section-title">Why mountain cleanup takes longer</h2><div class="problem-points"><article><h3>Difficult access</h3><p>Narrow paths, loose ground and steep sections limit where crews and equipment can go.</p></article><article><h3>Dispersed litter</h3><p>A small amount of litter can require covering a long route on foot.</p></article><article><h3>Seasonal workload</h3><p>After snowmelt and busy seasons, operators need time to inspect paths and schedule work.</p></article><article><h3>Staff and volunteer logistics</h3><p>Crews need safe access, a waste handoff point and a plan for reaching remote sections.</p></article></div></div></section>
+<section class="section section-dark" id="data-charts"><div class="container">
+ <div class="split-heading"><div><p class="section-label">Historical Swiss context</p><h2>About CHF 192 million in 2010</h2></div><div><p>The 2011 FOEN study estimated direct litter cleanup costs from pedestrian litter in Swiss municipalities and public transport in 2010. It reported about CHF 144 million for municipalities and CHF 48 million for public transport. Its uncertainty estimate applied only to municipal costs. The study did not establish alpine-specific costs or potential robot savings.</p><a class="link-arrow" href="https://www.bafu.admin.ch/dam/de/sd-web/8hgQ4067YIiF/littering_kostet.pdf">Read the FOEN study <span aria-hidden="true">↗</span></a></div></div>
+ <details class="planning-calculator"><summary>Explore a hypothetical pilot budget</summary>
+ <p>Enter assumptions for one comparable cleanup mission. Setup, supervision and recovery use the same hourly rate as manual labor. These figures are inputs for planning. A field trial would be needed to measure actual costs and service levels.</p>
+ <form id="mission-calculator"><div class="calculator-fields"><label>Labor rate (CHF/hour)<input id="laborRate" type="number" required min="0" max="1000000" step="any" value="40"/></label><label>Manual cleanup hours<input id="manualHours" type="number" required min="0" max="1000000" step="any" value="8"/></label><label>Robot operation (CHF)<input id="robotCost" type="number" required min="0" max="1000000" step="any" value="250"/></label><label>Supervision hours<input id="supervision" type="number" required min="0" max="1000000" step="any" value="2"/></label><label>Setup hours<input id="setup" type="number" required min="0" max="1000000" step="any" value="1"/></label><label>Travel (CHF)<input id="travel" type="number" required min="0" max="1000000" step="any" value="50"/></label><label>Maintenance allowance (CHF)<input id="maintenance" type="number" required min="0" max="1000000" step="any" value="25"/></label><label>Hours for failed pickups and recovery<input id="recovery" type="number" required min="0" max="1000000" step="any" value="0.5"/></label></div></form>
+ <div class="calculator-results"><div>Manual scenario <output id="manualOut"></output></div><div>Robot-assisted scenario <output id="robotOut"></output></div></div><p id="scenarioResult" role="status"></p>
+ </details></div></section><section class="section section-sage"><div class="container"><div class="eyebrow"><i></i>SOURCES &amp; RESEARCH</div><h2 class="section-title">Evidence behind the mission.</h2><p class="section-lead">We link original sources and distinguish published context from figures cited in our 2026 hackathon deck.</p><div class="source-list"><a href="https://www.bafu.admin.ch/en/state-wastemanagement" rel="noopener" target="_blank"><span>FEDERAL ENVIRONMENTAL OFFICE</span><h3>Waste management in Switzerland</h3><p>Official context for littering, cleanup burden and economic costs.</p><b>Source ↗</b></a><a href="https://www.bafu.admin.ch/en/faq-plastics-in-the-environment" rel="noopener" target="_blank"><span>FEDERAL ENVIRONMENTAL OFFICE</span><h3>Plastics in the environment</h3><p>Why plastic litter enters ecosystems and how responsibility for prevention is organized.</p><b>Source ↗</b></a><a href="https://summit-foundation.org/en/clean-up-tour/" rel="noopener" target="_blank"><span>SUMMIT FOUNDATION</span><h3>Mountain Clean-Up Tour</h3><p>On-the-ground alpine cleanup campaigns and volunteer action.</p><b>Source ↗</b></a><a href="https://www.bafu.admin.ch/dam/de/sd-web/8hgQ4067YIiF/littering_kostet.pdf" rel="noopener" target="_blank"><span>FOEN · HISTORICAL STUDY / 2011</span><h3>Litter-dropping costs money</h3><p>Historical methodology and cleanup costs—not a current 2026 estimate.</p><b>Source ↗</b></a></div></div></section><section class="cta-section"><div class="container"><h2>Discuss a cleanup route</h2><p>Tell us how your team maintains the trail and where access makes the work difficult.</p><a class="button solid darkbtn" href="#/pilot/inquiry">Explore a pilot <span aria-hidden="true">↗</span></a></div></section>
+</main>
+<main class="site-page" data-site-page="about" hidden tabindex="-1">
+<section class="section company-intro"><div class="container"><div><p class="section-label">Company · Switzerland</p><h1>Built in Leukerbad.</h1><p class="lead">The machine began as an engineering collaboration. Today it provides a prototype to test and a starting point for outdoor validation.</p></div><figure><img width="1800" height="1200" src="assets/gallery/web/DSC00935.webp" loading="lazy" alt="The LitterBase team with the robot dog in Leukerbad"/><figcaption>The LitterBase team · Leukerbad 2026</figcaption></figure></div></section><section class="section company-pitch" id="pitch" aria-labelledby="company-pitch-title">
+  <div class="container company-pitch-layout">
+    <div>
+      <p class="section-label">Leukerbad Robotics Hackathon · <time datetime="2026-11">November 2026</time></p>
+      <h2 class="section-title" id="company-pitch-title">The pitch that started LitterBase</h2>
+      <p>“Clean, from the bottom to the top” was our proposal for tackling litter from village paths to mountain trails. The team presented a supervised workflow in which a camera detects litter, a wheeled base moves into position, and a robotic arm lifts the item into an onboard bin.</p>
+      <p>We showed an indoor pickup with the prototype built during the hackathon. The pitch also proposed a spring 2027 trial on the Römerweg and discussed LiDAR-mapped patrols as future work.</p>
+      <div class="company-pitch-actions">
+        <a class="button solid" href="assets/litterbase-leukerbad-hackathon-pitch.pdf" download>Download pitch <small>PDF · 48 MB</small> <span aria-hidden="true">↓</span></a>
+        <a class="button outline" href="#/demo/footage">Watch the prototype demo <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+    <figure>
+      <img src="assets/leukerbad-pitch-cover.jpg" width="1220" height="686" loading="lazy" decoding="async" alt="Opening slide from the original LitterBase pitch at the Leukerbad Robotics Hackathon"/>
+      <figcaption>Original pitch cover · Clean, from the bottom to the top</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="section section-dark company-gallery" id="gallery" aria-labelledby="gallery-title"><div class="container"><div class="company-team-heading"><div><p class="section-label">Gallery</p><h2 class="section-title" id="gallery-title">Behind the build</h2><p class="section-lead">Click a photo to enlarge it.</p></div><a class="button outline" href="https://1drv.ms/f/c/577f93162c4dd007/IgAJsUF49AElQLXAvaICUA_6AbFklpXQn2Gw42dcPnrVVms?e=oepg2c" target="_blank" rel="noopener noreferrer">Full photo album <span aria-hidden="true">↗</span></a></div><div class="gallery-grid" id="gallery-grid"></div></div></section>
+<dialog class="lightbox" id="lightbox"><button type="button" aria-label="Close">×</button><img alt="" src=""/><p></p></dialog>
+
+</main>
+<main class="site-page" data-site-page="team" hidden tabindex="-1">
+<section class="section section-cream company-team" id="team" aria-labelledby="team-title"><div class="container"><div class="company-team-heading"><div><p class="section-label">Team</p><h1 class="section-title" id="team-title">The hackathon team</h1><p class="section-lead">Seven contributors behind the Leukerbad prototype. Connect with us on LinkedIn.</p></div></div><div class="team-cards">
+<article class="team-card"><img src="assets/318611fb7391c.webp" width="320" height="320" loading="lazy" decoding="async" alt="Anna Polova"/><h3>Anna Polova</h3><div class="team-links"><a href="https://www.linkedin.com/in/anna-polova-786835270/" target="_blank" rel="noopener noreferrer">LinkedIn profile<b aria-hidden="true">↗</b></a></div></article>
+<article class="team-card"><img src="assets/513b67ff6f42e.webp" width="320" height="320" loading="lazy" decoding="async" alt="Rokas Bertasius"/><h3>Rokas Bertasius</h3><div class="team-links"><a href="https://www.linkedin.com/in/rokasbertasius" target="_blank" rel="noopener noreferrer">LinkedIn profile<b aria-hidden="true">↗</b></a></div></article>
+<article class="team-card"><img src="assets/7f435c39d4d8f.webp" width="320" height="320" loading="lazy" decoding="async" alt="Emanuel Tugarinov"/><h3>Emanuel Tugarinov</h3><div class="team-links"><a href="https://www.linkedin.com/in/emanuel-tugarinov-665699378/" target="_blank" rel="noopener noreferrer">LinkedIn profile<b aria-hidden="true">↗</b></a></div></article>
+<article class="team-card"><img src="assets/8841034a1ba61.webp" width="320" height="320" loading="lazy" decoding="async" alt="Iustinian-Alexandru Lungu"/><h3>Iustinian-Alexandru Lungu</h3><div class="team-links"><a href="https://www.linkedin.com/in/iustin-lungu-4b744b254/" target="_blank" rel="noopener noreferrer">LinkedIn profile<b aria-hidden="true">↗</b></a></div></article>
+<article class="team-card"><img src="assets/9c7a5cafae442.webp" width="320" height="320" loading="lazy" decoding="async" alt="Max Dittmann"/><h3>Max Dittmann</h3><div class="team-links"><a href="https://www.linkedin.com/in/max-dittmann-engineering/" target="_blank" rel="noopener noreferrer">LinkedIn profile<b aria-hidden="true">↗</b></a></div></article>
+<article class="team-card"><img src="assets/0b74a35a5db02.webp" width="320" height="320" loading="lazy" decoding="async" alt="Eliot Pailloucq"/><h3>Eliot Pailloucq</h3><div class="team-links"><a href="https://www.linkedin.com/in/eliot-pailloucq/" target="_blank" rel="noopener noreferrer">LinkedIn profile<b aria-hidden="true">↗</b></a></div></article>
+<article class="team-card"><img src="assets/de4dfab98b6de.webp" width="320" height="320" loading="lazy" decoding="async" alt="Paul Lefeuvre"/><h3>Paul Lefeuvre</h3><div class="team-links"><a href="https://www.linkedin.com/in/paul--lefeuvre" target="_blank" rel="noopener noreferrer">LinkedIn profile<b aria-hidden="true">↗</b></a></div></article>
+</div></div></section>
+</main>
+<main class="site-page" data-site-page="demo" hidden tabindex="-1">
+
+<section class="section section-dark" id="footage"><div class="container"><div class="demo-intro"><p class="section-label">Controlled-condition prototype demonstration</p><h1>From pixels to pickup.</h1><p>The original hackathon footage shows the integrated prototype collecting a plastic bottle indoors.</p></div><div class="video-frame big-video film-screen" data-film-screen>
+ <img src="assets/film/prototype-poster.jpg" width="960" height="540" alt="The prototype’s gripper lifting a plastic bottle during the indoor demonstration" loading="lazy"/>
+ <button class="film-play" type="button" data-film-play><span aria-hidden="true">▶</span> Play the original film</button>
+ <video hidden controls playsinline preload='none' poster='assets/film/prototype-poster.jpg'><source src='assets/efc1f1447d9e2.mp4' type='video/mp4'/></video>
+ <noscript><video controls playsinline preload='none' poster='assets/film/prototype-poster.jpg' src='assets/efc1f1447d9e2.mp4'></video></noscript>
+</div><div class="split-heading after-demo"><div><div class="eyebrow"><i></i>WHAT YOU ARE WATCHING</div><h2>Perception connected<br/><span class="accent">to physical action.</span></h2></div><p>The demo shows hardware coordination and a controlled-condition pickup workflow. The clip establishes a demonstrated pickup under controlled conditions. It leaves the level of operator involvement and repeatability open.</p></div><div class="demonstration-grid film-excerpts"><article><span>01 / PHYSICAL SYSTEM</span><h3>Integrated robot</h3><p>AgiBot D1 Ultra platform with mounted SO-101 robotic arm.</p><button class="button outline" data-clip="position" type="button">Play positioning</button></article><article><span>02 / PERCEPTION</span><h3>Visual tracking</h3><p>Camera input supports locating litter and selecting an object.</p><button class="button outline" data-clip="detect" type="button">Play detection</button></article><article><span>03 / ACTION</span><h3>Grasp and deposit</h3><p>The arm closes on the bottle, lifts it and folds back above the bin.</p><button class="button outline" data-clip="manipulate" type="button">Play grasp</button> <button class="button outline" data-clip="collect" type="button">Play deposit</button></article></div><details class="demo-transcript"><summary>Visual transcript</summary><ol><li>The wheeled robot moves across the indoor test area with the arm raised.</li><li>The annotated front camera feed shows detections and a driving readout.</li><li>The robot stops near a bottle, lowers the gripper and grasps it.</li><li>The arm lifts the bottle and folds back over the onboard tray to deposit it.</li></ol></details></div></section>
+<section class="section robot-editorial robot-editorial-trails" aria-labelledby="demo-field-title">
+  <div class="robot-editorial-media">
+    <img width="1920" height="1080" src="assets/mountain-bank/matterhorn-zermatt-02.jpg" alt="Larch trees and the Matterhorn reflected in an alpine lake" loading="lazy" decoding="async"/>
+  </div>
+  <div class="robot-editorial-copy">
+    <p class="section-label">Field testing</p>
+    <h2 id="demo-field-title">What changes outdoors?</h2>
+    <p>On a trail, shadows can obscure a target and uneven ground can put it beyond the gripper’s reach. Field trials will test how reliably the robot can complete the same pickup under those conditions.</p>
+    <a class="link-arrow" href="#/technology/model">Inspect the pickup motion <span aria-hidden="true">↗</span></a>
+  </div>
+</section>
+<section class="section section-cream"><div class="container"><div class="eyebrow"><i></i>ENGINEERING VALIDATION</div><h2 class="section-title">What we’ll measure next</h2><p class="section-lead">The next trials will measure pickup success, cycle time, terrain handling and operating cost.</p><div class="benchmark"><div><strong>01</strong><span>PICKUP SUCCESS RATE</span><p>Successful deposits / total attempts across standardized test objects.</p><b>NOT YET PUBLISHED</b></div><div><strong>02</strong><span>COLLECTION CYCLE TIME</span><p>Time from initial target recognition to verified deposit.</p><b>NOT YET PUBLISHED</b></div><div><strong>03</strong><span>TERRAIN &amp; AUTONOMY</span><p>Incline, surface handling, intervention rate and route completion.</p><b>TO BE FIELD-TESTED</b></div><div><strong>04</strong><span>MISSION ECONOMICS</span><p>Full robot operating cost versus the site’s manual baseline.</p><b>TO BE VALIDATED</b></div></div></div></section><section class="cta-section"><div class="container"><h2>Help validate the next pickup</h2><p>We’re looking for partners who can help plan a supervised test on a real maintenance route.</p><a class="button solid darkbtn" href="#/pilot/inquiry">Explore a pilot <span aria-hidden="true">↗</span></a></div></section>
+</main>
+<main class="site-page" data-site-page="pilot" hidden tabindex="-1">
+<section class="section enterprise-intro"><div class="container"><div><p class="section-label">Field-validation partnership</p><h1>Design a pilot around your terrain.</h1><p class="lead">Work with us to define a supervised trial for a specific cleanup route, with site requirements and a measurement plan agreed in advance.</p><a class="button solid" href="#/pilot/inquiry">Contact the team <span aria-hidden="true">↘</span></a></div><aside aria-label="Pilot criteria"><span class="section-label">A suitable site</span><ol><li>Defined maintenance route</li><li>Local operator and access permissions</li><li>Supervised testing window</li><li>Existing cleanup workflow for comparison</li></ol></aside></div></section>
+<section class="section section-dark"><div class="container"><div class="split-heading"><div><div class="eyebrow"><i></i>THE FIRST FIELD PROGRAM</div><h2>Take the robot<br/><span class="accent">outside the lab.</span></h2></div><p>Our preferred first outdoor test is a Swiss alpine hiking trail, potentially near Leukerbad. A partner would help select a manageable route and agree on the supervision, access and safety plan before testing.</p></div><div class="pilot-layout"><div class="pilot-photo"><img width="2048" height="1365" loading="lazy" decoding="async" alt="Hiking trail in a Swiss alpine environment" src="assets/99a671efb5e19.webp"/><span>ILLUSTRATIVE ALPINE ENVIRONMENT · NOT A CONFIRMED TEST SITE</span></div><div class="pilot-aside"><h3>What we'll validate together</h3><ul><li><span>01</span> Litter collection and repeatability</li><li><span>02</span> Mobility on uneven outdoor paths</li><li><span>03</span> Supervision and safety requirements</li><li><span>04</span> Cost compared with current cleanup</li><li><span>05</span> Site requirements, maintenance and trial logistics</li></ul></div></div></div></section><section class="section section-dark"><div class="container"><h2 class="section-title">How a pilot would work</h2><div class="problem-points"><article><h3>Agree the site</h3><p>Define the route, target litter, site permissions, access for transport, a handoff point and the hours when the route can safely be tested.</p></article><article><h3>Plan for supervision</h3><p>Name the supervising operator and agree on stop criteria, public separation, weather limits and how to retrieve the robot.</p></article><article><h3>Measure feasibility</h3><p>Record pickup success, cycle time, interventions and terrain limits. Compare measured costs and service levels with the current cleanup workflow.</p></article></div></div></section>
+<section class="section section-cream"><div class="container"><div class="eyebrow"><i></i>EARLY PARTNER FIT</div><h2 class="section-title">Who we would love to speak with.</h2><p class="section-lead">We are at the prototype and partner-discovery stage, not selling a production fleet.</p><div class="customer-cards"><div class="customer-card"><span>01 / RESORTS</span><h3>Ski &amp; mountain<br/>operators</h3><p>Organizations responsible for seasonal litter around mountain infrastructure, hiking routes and tourist areas.</p></div><div class="customer-card"><span>02 / PUBLIC LAND</span><h3>Municipalities<br/>&amp; authorities</h3><p>Teams maintaining public trails, forests, natural parks and hard-to-access municipal spaces.</p></div></div></div></section>
+<section class="section section-dark" id="inquiry"><div class="container">
+<div class="split-heading"><div><p class="section-label">Pilot inquiry</p><h2>Tell us about your terrain</h2></div><p>Message any of us on LinkedIn with your site, the litter you deal with and what makes cleanup difficult.</p></div>
+<a class="button solid" href="#/team">Meet the team <span aria-hidden="true">↗</span></a>
+<li><span>Anna Polova</span><a href="https://www.linkedin.com/in/anna-polova-786835270/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></li><li><span>Rokas Bertasius</span><a href="https://www.linkedin.com/in/rokasbertasius" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></li><li><span>Emanuel Tugarinov</span><a href="https://www.linkedin.com/in/emanuel-tugarinov-665699378/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></li><li><span>Iustinian-Alexandru Lungu</span><a href="https://www.linkedin.com/in/iustin-lungu-4b744b254/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></li><li><span>Max Dittmann</span><a href="https://www.linkedin.com/in/max-dittmann-engineering/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></li><li><span>Eliot Pailloucq</span><a href="https://www.linkedin.com/in/eliot-pailloucq/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></li><li><span>Paul Lefeuvre</span><a href="https://www.linkedin.com/in/paul--lefeuvre" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></li>
+</div></section>
+<!-- Inquiry form disabled: no endpoint is connected. Re-enable together with the inquiry.js script tag.
+<section class="section section-dark" id="inquiry"><div class="container">
+<div class="split-heading"><div><p class="section-label">Pilot inquiry</p><h2>Tell us about your terrain</h2></div><p id="inquiry-privacy">No inquiry endpoint is connected. This form prepares a draft in your browser. LitterBase’s site does not transmit or store the entries, and copying is optional.</p></div>
+<form id="pilot-form" class="pilot-form" data-endpoint="" aria-describedby="inquiry-privacy" hidden>
+<div class="fields">
+<label>Name<input name="name" autocomplete="name" maxlength="120" required/></label>
+<label>Work email<input type="email" name="email" autocomplete="email" maxlength="254" required/></label>
+<label>Organization<input name="organization" autocomplete="organization" maxlength="180" required/></label>
+<label>Environment type<select name="environment" required><option value="">Select an environment</option><option>Mountain trail or resort</option><option>Forest or natural area</option><option>Remote or steep terrain</option><option>Other</option></select></label>
+<label>Inquiry type<select name="inquiryType" required><option value="">Select an inquiry type</option><option>Field pilot</option><option>Research collaboration</option><option>General inquiry</option></select></label>
+</div>
+<label>Cleanup challenge<textarea name="challenge" rows="5" maxlength="3000" required></textarea></label>
+<button class="button solid" type="submit">Prepare inquiry draft</button>
+<p class="form-note" id="form-status" role="status" aria-atomic="true"></p>
+<div class="inquiry-output" hidden id="inquiry-output"><h3>Inquiry draft</h3><pre id="inquiry-text"></pre><button class="button outline" id="copy-inquiry" type="button">Copy draft</button></div>
+</form><noscript><p>Enable JavaScript to prepare a local inquiry draft.</p></noscript></div></section>
+-->
+</main><footer class="footer"><div class="container"><div class="footer-top"><div><a class="brand foot-brand" href="#/home">LitterBase</a><p>Engineering cleaner natural environments.<br/>Born in the Swiss Alps. Built to go further.</p></div><div class="footer-nav"><div><span class="mini">EXPLORE</span><a href="#/solution">The Robot</a><a href="#/technology">Technology</a><a href="#/impact">Impact &amp; research</a><a href="#/demo">Prototype demo</a></div><div><span class="mini">CONNECT</span><a href="#/pilot">Pilot program</a><a href="#/team">Team</a><a href="#/about">Company</a><a href="#/pilot/inquiry">Contact</a></div></div></div><div class="footer-bottom"><span>© 2026 LitterBase · Switzerland · Prototype-stage company</span><span>Built for the climb.</span></div></div></footer><section class="photo-credits"><div class="container"><span>PHOTO CREDITS</span> Mountain photography: <a href="assets/mountain-bank/credits.json">photo bank credits</a>. Swiss Alps &amp; forest photography: <a href="https://unsplash.com/photos/a-landscape-with-trees-and-mountains-N36ggPl64RE">World of Magic / Unsplash</a>, <a href="https://unsplash.com/photos/mountain-valley-with-forest-and-path-Tbma1TlJjd8">Daniel R. / Unsplash</a>, <a href="https://unsplash.com/photos/two-hikers-walk-up-a-rocky-mountain-trail-PNIj8eIwjFU">Thierry Lemaitre / Unsplash</a>. Engineering photographs &amp; demo: LitterBase hackathon team.</div></section><script defer src="site.js"></script><!-- <script defer src="inquiry.js"></script> --><script defer src="gallery.js"></script><script defer="" src="cinematic.js"></script><script defer src="assets/robot-player.js"></script><script defer src="assets/station-map.js"></script><script defer src="experience.js"></script></body></html>
